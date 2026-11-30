@@ -159,7 +159,7 @@ Generated using `matplotlib` and sent as PNG images via Telegram's `sendPhoto` A
 TELEGRAM_BOT_TOKEN=...
 GROUP_CHAT_ID=...
 SUMMARY_TIME=20:00          # 24h HH:MM, local time
-SUMMARY_INTERVAL_DAYS=2
+SUMMARY_INTERVAL_DAYS=14
 TIMEZONE=Asia/Hong_Kong
 ```
 

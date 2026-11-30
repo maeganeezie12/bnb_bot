@@ -21,7 +21,7 @@ logging.basicConfig(
 
 TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 GROUP_CHAT_ID = int(os.getenv("GROUP_CHAT_ID"))
-SUMMARY_INTERVAL_DAYS = int(os.getenv("SUMMARY_INTERVAL_DAYS", "2"))
+SUMMARY_INTERVAL_DAYS = int(os.getenv("SUMMARY_INTERVAL_DAYS", "14"))
 
 
 async def scheduled_summary(context):
